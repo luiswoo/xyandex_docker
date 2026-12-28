@@ -1,0 +1,17 @@
+{
+  "ProxyMode": "fixed_servers",
+  "ProxyServer": "yabro-squid:3128",
+  "QuicAllowed": false,
+  "DnsOverHttpsMode": "off",
+  "BuiltInDnsClientEnabled": false,
+  "WebRtcIPHandling": "disable_non_proxied_udp",
+  "HttpsOnlyMode": "force_enabled",
+  "SSLErrorOverrideAllowed": false,
+  "BlockThirdPartyCookies": true,
+  "SyncDisabled": true,
+  "MetricsReportingEnabled": false,
+  "BackgroundModeEnabled": false,
+  "DefaultGeolocationSetting": 1,
+  "AudioCaptureAllowed": false,
+  "VideoCaptureAllowed": false
+}

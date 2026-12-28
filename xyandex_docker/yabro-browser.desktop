@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Изолированный Яндекс.Браузер
+Name[ru]=Изолированный Яндекс.Браузер
+Comment=Банковский браузер в изолированном контейнере
+Comment[ru]=Банковский браузер в изолированном контейнере
+Exec=__PROJECT_DIR__/launch.sh
+Icon=yandex-browser
+Terminal=true
+Categories=Network;WebBrowser;
+Keywords=browser;internet;sber;bank;
